@@ -2,13 +2,7 @@
 
 A Flutter-based chat interface similar to Messenger or WhatsApp, demonstrating complex layouts with scrolling.
 ## Demo
-
-<video width="640" controls>
-	<source src="assets/demo.mp4" type="video/mp4">
-	Your browser does not support the video tag. You can download the demo here: [assets/demo.mp4](assets/demo.mp4)
-</video>
-
-*If the video doesn't play on GitHub, view the README locally or open the file in a web browser that supports HTML5 video.*
+https://github.com/user-attachments/assets/715e9b05-ba5c-4266-a8be-7d2955dc9fd0
 ## Features
 
 ### Core UI Components
